@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>B Sasikala Portfolio</title>
+
+<style>
+
+/* FIX SMOOTH SCROLL */
+html{
+    scroll-behavior:smooth;
+}
+
+/* BODY */
+body{
+    margin:0;
+    font-family:Arial;
+    background:#fff0f5;
+}
+
+/* NAVBAR */
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#ff4fa3;
+    padding:15px;
+    color:white;
+    position:sticky;
+    top:0;
+    z-index:999;
+}
+
+.navbar ul{
+    list-style:none;
+    display:flex;
+    margin:0;
+    padding:0;
+}
+
+.navbar ul li{
+    margin:0 12px;
+}
+
+.navbar ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.navbar ul li a:hover{
+    color:black;
+}
+
+/* SECTION FIX (IMPORTANT - prevents jump issue) */
+section{
+    scroll-margin-top:80px;
+    padding:60px 20px;
+}
+
+/* HERO */
+.hero{
+    text-align:center;
+    padding:100px 20px;
+    background:linear-gradient(135deg,#ffb6d9,#ff69b4);
+    color:white;
+    animation:fade 1s ease-in-out;
+}
+
+.hero h1{
+    font-size:40px;
+}
+
+/* CONTAINER */
+.container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+/* CARD */
+.card{
+    background:white;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+/* MOVE EFFECT */
+.card:hover{
+    transform:translateY(-10px);
+}
+
+/* HEADINGS */
+h2{
+    text-align:center;
+    color:#ff4fa3;
+}
+
+/* BUTTON */
+button{
+    background:#ff4fa3;
+    color:white;
+    padding:10px 15px;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+/* SKILL LIST STYLE */
+ul li{
+    margin:5px 0;
+}
+
+/* POPUP */
+.popup{
+    display:none;
+    position:fixed;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    width:300px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.3);
+}
+
+.close{
+    float:right;
+    cursor:pointer;
+    color:red;
+}
+
+/* FORM */
+input,select,textarea{
+    width:100%;
+    margin:8px 0;
+    padding:10px;
+    border:1px solid #ffb6d9;
+    border-radius:6px;
+}
+
+/* ANIMATION */
+@keyframes fade{
+    from{opacity:0; transform:translateY(-20px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <h2>B Sasikala</h2>
+
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</div>
+
+<!-- HOME -->
+<section id="home" class="hero">
+    <h1>Hi 👋 I am B Sasikala</h1>
+    <p>AI-ML | Computer Science Student</p>
+    <button onclick="openPopup()">Contact Me</button>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<h2>About Me</h2>
+<div class="container">
+    <div class="card">
+        I am a Computer Science and Engineering (AI-ML) student passionate about web development and programming.
+        I enjoy learning new technologies and building projects.
+        My goal is to become a skilled software developer.
+    </div>
+</div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+<h2>Education</h2>
+<div class="container">
+    <div class="card">B.Tech AI-ML - Gayatri Vidya Parishad College of Engineering for Women</div>
+    <div class="card">Intermediate MPC - Sasi Junior College</div>
+    <div class="card">Secondary Education - Z.P High School</div>
+</div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+<h2>Skills</h2>
+<div class="container">
+
+    <div class="card">
+        <h3>Programming</h3>
+        <ul>
+            <li>C</li>
+            <li>C++</li>
+            <li>Java</li>
+            <li>Python</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h3>Web Development</h3>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h3>Database</h3>
+        <ul>
+            <li>MySQL</li>
+            <li>DBMS</li>
+        </ul>
+    </div>
+
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+<h2>Projects</h2>
+<div class="container">
+
+    <div class="card">
+        <h3>Greeting Cards & Birthday System</h3>
+        <p>Developed a DBMS project to manage greeting cards and invitations.</p>
+
+        <h4>Highlights:</h4>
+        <ul>
+            <li>Database design</li>
+            <li>SQL queries</li>
+            <li>Data handling</li>
+        </ul>
+    </div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<h2>Contact</h2>
+<div class="container">
+    <div class="card">
+        <p>📞 6309656809</p>
+        <p>✉ bongu.rukmini139@gmail.com</p>
+    </div>
+</div>
+</section>
+
+<!-- POPUP -->
+<div class="popup" id="popup">
+    <span class="close" onclick="closePopup()">❌</span>
+    <h3>Contact Me</h3>
+
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+
+        <select required>
+            <option value="">Select Purpose</option>
+            <option>Project</option>
+            <option>Internship</option>
+            <option>Job</option>
+            <option>Other</option>
+        </select>
+
+        <textarea placeholder="Your Message" required></textarea>
+
+        <button type="submit">Send</button>
+    </form>
+</div>
+
+<script>
+function openPopup(){
+    document.getElementById("popup").style.display="block";
+}
+
+function closePopup(){
+    document.getElementById("popup").style.display="none";
+}
+</script>
+
+</body>
+</html>
